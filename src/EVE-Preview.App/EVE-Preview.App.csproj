@@ -19,9 +19,11 @@
     <TargetFramework>net10.0-windows10.0.17763.0</TargetFramework>
     <RootNamespace>EvePreview.App</RootNamespace>
     <AssemblyName>EVE-Preview</AssemblyName>
-    <Version>1.2.1</Version>
-    <AssemblyVersion>1.2.1</AssemblyVersion>
-    <FileVersion>1.2.1</FileVersion>
+    <Version>1.2.2</Version>
+    <AssemblyVersion>1.2.2</AssemblyVersion>
+    <FileVersion>1.2.2</FileVersion>
+    <PackageLicenseExpression>LicenseRef-MITNC-1.0</PackageLicenseExpression>
+    <Copyright>Copyright (c) 2026 extrame911</Copyright>
     <PlatformTarget>x64</PlatformTarget>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <SelfContained>true</SelfContained>

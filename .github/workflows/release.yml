@@ -61,10 +61,10 @@ jobs:
           $notes = @'
           ## Changes
 
-          - Release assets now include both the self-contained folder build and the single-file build as ZIP archives.
-          - Added checksums for both release archives.
-          - Removed the pause/resume API and separated the always-on client control plane from thumbnail rendering.
-          - Client hotkeys, cycle groups, window layouts and bulk window actions now use the client registry directly.
+          - Replaced the Unlicense with the MIT + NO CLAUDE License (MITNC-1.0), using the `LicenseRef-MITNC-1.0` package identifier.
+          - Updated English and Chinese licensing, fork and redistribution notices.
+          - Release assets include both the folder build and single-file build as ZIP archives.
+          - Client hotkeys, cycle groups, window layouts and bulk window actions use the client registry independently of thumbnail rendering.
           - Stopping previews disposes only thumbnails and overlays while process discovery, hotkeys, cycle groups and the window-operation queue remain active.
 
           ## Verification

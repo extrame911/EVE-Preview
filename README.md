@@ -1,14 +1,16 @@
 # EVE-Preview
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A Windows x64 multi-client preview and window-control utility for EVE Online. It shows unmodified live thumbnails of configured EVE clients, switches between them, and saves or restores client window layouts.
 
 [中文说明](README-cn.md)
 
 ## Project status
 
-- **License:** [Unlicense](LICENSE) — public domain. You may copy, modify, redistribute, or sell this software without permission or attribution.
+- **License:** [MITNC-1.0](LICENSE) — source-available, MIT-style terms except that Anthropic, PBC and its affiliates are excluded. It is not OSI open source.
 - **AI-generated:** This project was developed with substantial AI-generated code and documentation. Review and test it before relying on it in critical environments.
-- **Forks are welcome:** You may fork, modify, and redistribute this project under the Unlicense. No further permission is required.
+- **Forks are welcome:** You may fork, modify, and redistribute this project under MITNC-1.0, provided the license and its Anthropic exclusion are preserved. No further permission is required for non-excluded parties.
 
 ## Features
 
@@ -119,10 +121,10 @@ Detailed design and behavior constraints are documented in [DESIGN.md](DESIGN.md
 
 ## License
 
-This is free and unencumbered software released into the public domain under the [Unlicense](LICENSE).
+This project is source-available under the [MIT + NO CLAUDE License 1.0 (MITNC-1.0)](LICENSE).
 
-Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any means.
+MIT-style permission is granted to copy, modify, publish, distribute, sublicense, and sell the work, except that Anthropic, PBC, its affiliates, and parties acting on their behalf are excluded and receive no rights. The exclusion, notice, and text-and-data-mining reservation must be preserved in copies and derivative works. MITNC-1.0 is not an OSI-approved open-source license.
 
 ## Forking and contributions
 
-Forks, modifications, derivative projects, and pull requests are welcome. Under the Unlicense, you do not need permission or attribution to publish a modified version, but keeping a link to the original project is appreciated.
+Forks, modifications, derivative projects, and pull requests are welcome from all non-excluded parties. Published forks and modified versions must retain the MITNC-1.0 license and the Anthropic exclusion; keeping a link to the original project is appreciated.

@@ -1,14 +1,16 @@
 # EVE-Preview
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Windows x64 的 EVE Online 多客户端原始预览与窗口管理工具。为配置指定的 EVE 客户端显示未经修改的实时缩略图，支持客户端切换，并可保存和恢复客户端窗口布局。
 
 [English README](README.md)
 
 ## 项目状态
 
-- **许可证：** [Unlicense](LICENSE)，即公有领域。任何人都可以复制、修改、再分发或销售本项目，无需额外授权或署名。
+- **许可证：** [MITNC-1.0](LICENSE)，源码可用；除 Anthropic, PBC 及其关联方被明确排除外，其余主体适用 MIT 式条款。它不是 OSI 认可的开源许可证。
 - **AI 生成：** 本项目包含大量由 AI 生成的代码和文档。在关键环境中使用前请自行审查和测试。
-- **欢迎 Fork：** 可以自由 Fork、修改并依据 Unlicense 再发布，无需额外申请许可。
+- **欢迎 Fork：** 非排除主体可依据 MITNC-1.0 自由 Fork、修改和再发布，但必须保留许可证及其中对 Anthropic 的排除条款，无需额外申请许可。
 
 ## 功能
 
@@ -119,10 +121,10 @@ tests/
 
 ## 许可证
 
-本项目依据 [Unlicense](LICENSE) 发布到公有领域，属于自由且无约束的软件。
+本项目依据 [MIT + NO CLAUDE License 1.0（MITNC-1.0）](LICENSE) 以源码可用形式发布。
 
-任何人都可以以源码或编译后二进制形式复制、修改、发布、使用、编译、销售或分发本软件，可用于商业或非商业目的，也可采用任何方式分发。
+除 Anthropic, PBC、其关联方及代表其行事的主体被排除且不获得任何权利外，其他主体获得 MIT 式的复制、修改、发布、分发、再许可和销售权利。复制及衍生作品必须保留排除条款、版权与许可声明以及文本和数据挖掘权利保留。MITNC-1.0 不是 OSI 认可的开源许可证。
 
 ## Fork 与贡献
 
-欢迎 Fork、修改、制作衍生项目或提交 Pull Request。依据 Unlicense，发布修改版本无需授权或署名，但保留指向原项目的链接会有所帮助。
+欢迎所有非排除主体 Fork、修改、制作衍生项目或提交 Pull Request。发布的 Fork 和修改版本必须保留 MITNC-1.0 许可证及对 Anthropic 的排除条款；保留指向原项目的链接会有所帮助。
