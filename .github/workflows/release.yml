@@ -44,8 +44,12 @@ jobs:
       - name: Package release archives and checksums
         shell: pwsh
         run: |
+          Copy-Item LICENSE artifacts/folder/LICENSE
+          Copy-Item LICENSE artifacts/single/LICENSE
+          Copy-Item README.md artifacts/single/README.md
+          Copy-Item README-cn.md artifacts/single/README-cn.md
           Compress-Archive -Path artifacts/folder/* -DestinationPath artifacts/EVE-Preview-folder.zip -CompressionLevel Optimal
-          Compress-Archive -Path artifacts/single/EVE-Preview.exe -DestinationPath artifacts/EVE-Preview-single.zip -CompressionLevel Optimal
+          Compress-Archive -Path artifacts/single/* -DestinationPath artifacts/EVE-Preview-single.zip -CompressionLevel Optimal
           $folderHash = (Get-FileHash artifacts/EVE-Preview-folder.zip -Algorithm SHA256).Hash.ToLowerInvariant()
           $singleHash = (Get-FileHash artifacts/EVE-Preview-single.zip -Algorithm SHA256).Hash.ToLowerInvariant()
           @(
@@ -76,8 +80,8 @@ jobs:
 
           ## Download
 
-          - `EVE-Preview-folder.zip`: folder build with runtime dependencies.
-          - `EVE-Preview-single.zip`: self-contained single-file build.
+          - `EVE-Preview-folder.zip`: folder build with runtime dependencies and LICENSE.
+          - `EVE-Preview-single.zip`: self-contained single-file build, LICENSE and README files.
           - `SHA256SUMS.txt`: SHA-256 checksums for both archives.
 
           No .NET installation is required.
